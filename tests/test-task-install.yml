@@ -1,0 +1,33 @@
+name: Test task installation
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      # Use the repository's own go.mod (the default go-version-file). Task
+      # v3.54.0 requires go >= 1.26.4, which the root go.mod satisfies.
+      - id: action
+        uses: .
+        with:
+          task-install: "yes"
+          task-version: "3.54.0"
+      - name: Assert task is installed with the requested version
+        run: |
+          TASK_BIN="$(go env GOPATH)/bin/task"
+          if [ ! -x "$TASK_BIN" ]; then
+            TASK_BIN="$(command -v task || true)"
+          fi
+          echo "task binary: $TASK_BIN"
+          if [ -z "$TASK_BIN" ] || [ ! -x "$TASK_BIN" ]; then
+            echo "FAIL: task binary not found"
+            exit 1
+          fi
+          VERSION="$("$TASK_BIN" --version 2>&1)"
+          echo "version: $VERSION"
+          if ! echo "$VERSION" | grep -q "3.54.0"; then
+            echo "FAIL: expected task version 3.54.0"
+            exit 1
+          fi
+          echo "PASS"
