@@ -1,6 +1,11 @@
 {
   "owner": "schubergphilis",
   "repo": "mcvs-golang-action",
-  "version": "",
-  "url": "https://github.com/schubergphilis/mcvs-golang-action"
+  "version": "v3.14.2",
+  "commit_sha": "1a7b33aae2e4c8287ef984620279cee4ead78ea9",
+  "url": "https://github.com/schubergphilis/mcvs-golang-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
