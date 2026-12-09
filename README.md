@@ -36,6 +36,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.14.0 | [`v3.14.0`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/tree/v3.14.0) | [`e68d0db`](https://github.com/schubergphilis/mcvs-golang-action/commit/e68d0db054673dcad06ad72a3e553ac48ef12872) | [`HARDENING.md`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/blob/v3.14.0/HARDENING.md) |
 | v3.14.1 | [`v3.14.1`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/tree/v3.14.1) | [`42a6dab`](https://github.com/schubergphilis/mcvs-golang-action/commit/42a6dabd511dec34bf7c44b161ccd345ff86abc4) | [`HARDENING.md`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/blob/v3.14.1/HARDENING.md) |
 | v3.14.2 | [`v3.14.2`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/tree/v3.14.2) | [`1a7b33a`](https://github.com/schubergphilis/mcvs-golang-action/commit/1a7b33aae2e4c8287ef984620279cee4ead78ea9) | [`HARDENING.md`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/blob/v3.14.2/HARDENING.md) |
+| v3.14.3 | [`v3.14.3`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/tree/v3.14.3) | [`f495062`](https://github.com/schubergphilis/mcvs-golang-action/commit/f49506232ac98be4d82c6aa8531ebf0ce71c96cb) | [`HARDENING.md`](https://github.com/chainguard-actions/schubergphilis-mcvs-golang-action/blob/v3.14.3/HARDENING.md) |
 
 ## Privacy
 
